@@ -1,0 +1,47 @@
+/* Tokens de design portados de Serviços_V4.html — mesma paleta, mesma fonte. */
+:root {
+  --blue: #1772f4;
+  --navy: #001d2f;
+  --pink: #eea9df;
+  --yellow: #ffe700;
+  --bg: #f0f4ff;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --muted: #64748b;
+  --up: #10b981;
+  --down: #ef4444;
+  --neutral: #94a3b8;
+}
+
+/* Modo escuro — segue o SO (prefers-color-scheme), sem alternador manual.
+   --navy vira claro porque seu papel dominante no CSS é texto forte (título,
+   valor de KPI, nome de projeto), não a cor navy em si; --pink/--yellow/--up/
+   --down/--neutral continuam iguais por serem acentos semânticos que já
+   funcionam em fundo escuro. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --blue: #4c8df6;
+    --navy: #e7ecf7;
+    --bg: #0b1220;
+    --surface: #121b2e;
+    --border: #26355a;
+    --text: #e7ecf7;
+    --muted: #93a0bc;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
